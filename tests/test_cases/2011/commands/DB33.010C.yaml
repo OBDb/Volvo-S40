@@ -9,10 +9,10 @@ test_cases:
     18DAF11004410C0000
     18DAF11804410C0000
 - expected_values:
-    RPM: 762
+    RPM: 734
   response: |-
     18DAF11004410C0BFF
-    18DAF11804410C0BE8
+    18DAF11804410C0B78
 - expected_values:
     RPM: 2046
   response: |-
